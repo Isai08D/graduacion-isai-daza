@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Graduacion Isaí Daza//ES
+BEGIN:VEVENT
+UID:graduacion-isai-20261221@invitacion.local
+DTSTAMP:20261219T140000Z
+DTSTART:20261221T140000Z
+SUMMARY:Graduación de Isaí Emiliano Daza Chaupis
+LOCATION:Teatrín – UNHEVAL\, Av. Universitaria N.º 601-607\, Pillco Marca 10003\, Huánuco\, Perú
+END:VEVENT
+END:VCALENDAR

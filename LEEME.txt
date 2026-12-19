@@ -1,0 +1,21 @@
+INVITACIÓN ISAÍ DAZA — MIDNIGHT GOLD V1
+
+Extrae todos los archivos en una carpeta NUEVA, independiente de la de Angie.
+Abre index.html con Live Server.
+Fotografía: copia tu foto como foto.jpg y cambia "foto": "" por "foto": "foto.jpg" en configuracion.js.
+Galería: agrega tus imágenes y configura "galeria": ["galeria1.jpg", "galeria2.jpg"].
+Audio: se incluyó provisionalmente el instrumental anterior (La Magia del Piano); usa solo si tienes permiso. Puedes sustituirlo o dejar "musica": "".
+WhatsApp: opcional; configura el número internacional sin símbolos.
+No se incluye fiesta de gala: no se han indicado datos de una celebración adicional.
+
+GITHUB PAGES
+Crea un repositorio público NUEVO y vacío llamado graduacion-isai-daza (sin README).
+En la nueva carpeta: git init; git branch -M main; git add .; git commit -m "Invitacion Isaí Daza V1"; git remote add origin https://github.com/Isai08D/graduacion-isai-daza.git; git push -u origin main
+En GitHub: Settings > Pages > Deploy from a branch > main > / (root) > Save.
+URL prevista: https://isai08d.github.io/graduacion-isai-daza/
+Generador: generador.html en el mismo sitio.
+No se requiere Netlify. No sobrescribas el repositorio de Angie.
+Los datos, fotos y audio que publiques serán públicos.
+
+
+V2: Se integró foto principal (foto.jpg) y una imagen para la galería (galeria1.jpg).

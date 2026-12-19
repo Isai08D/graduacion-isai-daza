@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070e1b">
+<meta name="description" content="Acompaña a Isaí Emiliano Daza Chaupis en su ceremonia de graduación de Ingeniería de Sistemas, promoción 2026.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><title>Isaí Daza | Mi graduación 2026</title>
+<link rel="stylesheet" href="estilos.css?v=1">
+<script src="configuracion.js?v=1" defer></script>
+<script src="invitacion.js?v=1" defer></script>
+<script src="efectos.js?v=1" defer></script>
+</head>
+<body class="cerrada">
+<a class="skip" href="#inicio">Ir a la invitación</a>
+
+<div class="fondo-aurora" aria-hidden="true">
+  <span class="aurora a1"></span>
+  <span class="aurora a2"></span>
+  <span class="aurora a3"></span>
+</div>
+<canvas class="cielo" id="cielo" aria-hidden="true"></canvas>
+<div class="ruido" aria-hidden="true"></div>
+
+<div class="cubierta" id="cubierta" role="dialog" aria-modal="true" aria-labelledby="titulo-sobre">
+  <div class="marco-cubierta" aria-hidden="true"></div><div class="cubierta-contenido"><div class="monograma" aria-hidden="true">I<span>D</span></div>
+    <span class="etiqueta">Una ocasión inolvidable</span>
+    <h1 id="titulo-sobre">Un sueño<br><em>hecho realidad</em></h1>
+    <p class="destinatario" id="destinatario-sobre">Para ti, con cariño</p>
+
+    <button class="sobre" id="abrir" aria-label="Abrir la invitación">
+      <span class="papel"><span data-iniciales>✦</span><small>Mi graduación · 2026</small></span>
+      <span class="doblez"></span>
+      <span class="solapa"></span>
+      <span class="sello" data-iniciales>✦</span>
+    </button>
+
+    <span class="etiqueta abrir-texto">✧ &nbsp; Toca el sobre para abrir &nbsp; ✧</span>
+    <p class="nota">Una invitación para celebrar juntos</p>
+  </div>
+</div>
+
+<div id="contenido" inert>
+  <div class="progreso" id="progreso"></div>
+
+  <header class="cabecera">
+    <a href="#inicio" class="marca" data-iniciales>✦</a>
+    <span>Isaí Daza · 2026</span>
+    <button class="boton-musica" id="musica-btn" aria-label="Reproducir música" aria-pressed="false">♫</button>
+  </header>
+
+  <main>
+    <section class="portada escena" id="inicio">
+      <div class="portada-texto aparecer">
+        <span class="etiqueta">Promoción · <span data-anio>—</span></span>
+        <div class="ornamento">✧ <span class="linea-oro"></span> ✦</div>
+        <h1>Mi <em>graduación</em></h1>
+        <p class="nombre" data-nombre>Isaí Emiliano Daza Chaupis</p>
+        <p data-carrera>Carrera profesional</p>
+        <p class="suave" data-universidad>Universidad</p>
+        <div class="hero-chips">
+          <span>21 · DIC · 2026</span>
+          <span>09:00 a. m.</span>
+          <span>UNHEVAL</span>
+        </div>
+        <div class="acciones">
+          <a class="boton primario" href="#dedicatoria">Descubre la invitación <span aria-hidden="true">↓</span></a>
+          <a class="boton" href="#galeria" id="ir-galeria" hidden>Ver galería</a>
+        </div>
+      </div>
+
+      <div class="retrato aparecer">
+        <div class="retrato-halo" aria-hidden="true"></div><div class="marco-retrato brillo-card">
+          <div class="foto-placeholder" aria-hidden="true"><svg class="emblema" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1ce"/><stop offset=".55" stop-color="#d4af69"/><stop offset="1" stop-color="#a77b40"/></linearGradient></defs><circle cx="120" cy="120" r="108" stroke="url(#gold)" stroke-opacity=".55"/><circle cx="120" cy="120" r="96" stroke="url(#gold)" stroke-opacity=".35" stroke-dasharray="2 6"/><path d="M120 7l6 13-6 13-6-13zM120 207l6 13-6 13-6-13zM7 120l13-6 13 6-13 6zM207 120l13-6 13 6-13 6z" fill="url(#gold)"/><path d="M56 79l64-29 64 29-64 29zM79 91v25c20 15 62 15 82 0V91M184 79v38" stroke="url(#gold)" stroke-width="2" stroke-linejoin="round"/><text x="120" y="177" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-size="53" letter-spacing="-3">ID</text><path d="M68 193h104" stroke="url(#gold)" stroke-opacity=".65"/></svg><span class="emblema-titulo">Promoción 2026</span><small>Ingeniería de Sistemas</small></div>
+          <img id="foto" alt="Fotografía de Isaí Daza" fetchpriority="high" hidden><span class="esquina e1" aria-hidden="true"></span><span class="esquina e2" aria-hidden="true"></span>
+        </div>
+        <span class="pie-retrato">EL COMIENZO DE UN NUEVO CAPÍTULO</span>
+      </div>
+    </section>
+
+    <section id="dedicatoria" class="escena seccion clara">
+      <div class="contenedor aparecer glass-card">
+        <span class="etiqueta">01 / Una invitación especial</span>
+        <div class="ornamento">✧</div>
+        <h2 id="destinatario">Querida familia y amigos</h2>
+        <p class="lema">El comienzo de algo extraordinario</p>
+        <p class="frase-personal">«Los grandes sueños no se alcanzan de un día para otro, sino con el valor de seguir adelante cuando el camino parece imposible».</p><p class="cita" id="dedicatoria-texto"></p>
+        <p class="firma">Con gratitud y aprecio, <span data-nombre></span></p>
+      </div>
+    </section>
+
+    <section id="ceremonia" class="escena seccion oscura">
+      <div class="contenedor aparecer glass-card">
+        <span class="etiqueta">02 / Reserva la fecha</span>
+        <h2>El gran <em>día</em></h2>
+        <p class="fecha" id="fecha">Fecha por confirmar</p>
+        <p id="hora" class="suave"></p>
+
+        <div class="contador" id="contador" aria-label="Cuenta regresiva">
+          <div><strong id="dias">—</strong><small>Días</small></div>
+          <div><strong id="horas">—</strong><small>Horas</small></div>
+          <div><strong id="minutos">—</strong><small>Minutos</small></div>
+          <div><strong id="segundos">—</strong><small>Segundos</small></div>
+        </div>
+
+        <p id="estado-fecha" class="suave">Pronto conocerás la fecha.</p>
+        <button class="boton" id="calendario" disabled>Guardar en mi calendario</button>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="escena seccion clara">
+      <div class="contenedor aparecer glass-card">
+        <span class="etiqueta">03 / Nos encontramos en</span>
+        <div class="ornamento">✧</div>
+        <h2>La <em>ceremonia</em></h2>
+        <h3 data-lugar>Lugar por confirmar</h3>
+        <p data-direccion></p>
+        <a class="boton oscuro" id="mapa" hidden target="_blank" rel="noopener noreferrer">Ver ubicación</a>
+      </div>
+    </section>
+
+    <section id="galeria" class="escena seccion clara" hidden>
+      <div class="contenedor ancho aparecer">
+        <span class="etiqueta">04 / Recuerdos</span>
+        <h2>Una <em>galería</em> de momentos</h2>
+        <p class="suave intro-galeria">Cada fotografía guarda un instante irrepetible de esta etapa tan especial.</p>
+        <div class="galeria-herramientas"><span>DESLIZA PARA EXPLORAR</span><div><button id="gal-prev" aria-label="Desplazar galería a la izquierda">←</button><button id="gal-next" aria-label="Desplazar galería a la derecha">→</button></div></div><div id="fotos" class="galeria premium-galeria" tabindex="0" aria-label="Galería de fotografías"></div><div class="galeria-puntos" id="gal-puntos"></div>
+      </div>
+    </section>
+
+    <section id="asistencia" class="escena seccion oscura">
+      <div class="contenedor aparecer glass-card">
+        <span class="etiqueta">Celebra conmigo</span>
+        <div class="ornamento">✧</div>
+        <h2>Tu presencia<br><em>hará la diferencia</em></h2>
+        <p>Será una alegría compartir contigo este logro y el comienzo de una nueva etapa.</p>
+        <a class="boton primario" id="whatsapp" hidden target="_blank" rel="noopener noreferrer">Confirmar asistencia por WhatsApp</a>
+        <p class="suave" id="rsvp-nota" hidden></p>
+        <p class="firma">Gracias por ser parte de mi historia.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-nombre></span> · <span data-anio>—</span><br>
+    <small>Con gratitud y nuevos sueños por cumplir.</small>
+  </footer>
+
+  <nav class="navegacion" aria-label="Navegación de escenas">
+    <button id="anterior" aria-label="Escena anterior">←</button>
+    <span id="escena-actual">01 / 05</span>
+    <button id="siguiente" aria-label="Escena siguiente">→</button>
+  </nav>
+
+  <audio id="audio" loop preload="none"></audio>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería ampliada" hidden>
+  <button class="lightbox-cerrar" id="cerrar-lightbox" aria-label="Cerrar imagen">×</button>
+  <button class="lightbox-nav previo" id="prev-lightbox" aria-label="Imagen anterior">←</button>
+  <figure class="lightbox-figura">
+    <img id="lightbox-img" alt="Vista ampliada de la galería"><figcaption id="lightbox-contador"></figcaption>
+  </figure>
+  <button class="lightbox-nav siguiente" id="next-lightbox" aria-label="Imagen siguiente">→</button>
+</div>
+
+<noscript>Activa JavaScript para abrir la invitación interactiva.</noscript>
+</body>
+</html>
